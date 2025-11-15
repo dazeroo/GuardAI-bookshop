@@ -1,0 +1,1898 @@
+# Translation of Themes - Dashwall in Korean
+# This file is distributed under the same license as the Themes - Dashwall package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-06-10 17:22:03+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: GlotPress/4.0.1\n"
+"Language: ko_KR\n"
+"Project-Id-Version: Themes - Dashwall\n"
+
+#. Description of the theme
+#: style.css
+#, gp-priority: high
+msgid "<a href=\"https://agnarson.com/wpthemes/dashwall/\">Dashwall</a> is a flexible blog and magazine theme with plenty of options. Optimized for all devices, this theme will stand out with a unique design, including dark/light mode. Demo: https://demo.agnarson.com/?theme=Dashwall"
+msgstr "<a href=\"https://agnarson.com/wpthemes/dashwall/\">Dashwall</a> is a flexible blog and magazine theme with plenty of options. Optimized for all devices, this theme will stand out with a unique design, including dark/light mode. Demo: https://demo.agnarson.com/?theme=Dashwall"
+
+#. Theme Name of the theme
+#: style.css
+#, gp-priority: high
+msgid "Dashwall"
+msgstr "Dashwall"
+
+#: single.php:23
+msgid "Tags:"
+msgstr "Tags:"
+
+#: single.php:15
+msgid "Pages:"
+msgstr "Pages:"
+
+#: searchform.php:3
+msgid "To search type and hit enter"
+msgstr "To search type and hit enter"
+
+#: index.php:13
+msgid "Latest"
+msgstr "Latest"
+
+#: inc/related-posts.php:7
+msgid "You may also like"
+msgstr "You may also like"
+
+#: inc/recent-comments.php:4
+msgid "Recent Comments"
+msgstr "Recent Comments"
+
+#: inc/post-nav.php:10
+msgid "Previous"
+msgstr "Previous"
+
+#: inc/post-nav.php:9
+msgid "Next"
+msgstr "Next"
+
+#: inc/post-nav.php:5
+msgid "Browse"
+msgstr "Browse"
+
+#: inc/page-title.php:34
+msgid "The page you are trying to reach does not exist, or has been moved. Please use the menus or the search box to find what you are looking for."
+msgstr "The page you are trying to reach does not exist, or has been moved. Please use the menus or the search box to find what you are looking for."
+
+#: inc/page-title.php:26
+msgid "Please try another search:"
+msgstr "Please try another search:"
+
+#: inc/page-title.php:24
+msgid "For the term"
+msgstr "For the term"
+
+#: inc/page-title.php:19
+msgid "search results"
+msgstr "search results"
+
+#: inc/page-title.php:17
+msgid "search result"
+msgstr "search result"
+
+#: inc/highlights.php:18
+msgid "Highlights"
+msgstr "Highlights"
+
+#: header.php:25
+msgid "Skip to content"
+msgstr "Skip to content"
+
+#: functions/theme-options.php:586
+msgid "Gradient Right"
+msgstr "Gradient Right"
+
+#: functions/theme-options.php:578
+msgid "Gradient Left"
+msgstr "Gradient Left"
+
+#: functions/theme-options.php:570
+msgid "Text Hover Color"
+msgstr "Text Hover Color"
+
+#: functions/theme-options.php:562
+msgid "Change color for the logo in dark mode"
+msgstr "Change color for the logo in dark mode"
+
+#: functions/theme-options.php:561
+msgid "Invert Dark Logo Color"
+msgstr "Invert Dark Logo Color"
+
+#: functions/theme-options.php:553
+msgid "Do not use with dark theme enabled"
+msgstr "Do not use with dark theme enabled"
+
+#: functions/theme-options.php:552
+msgid "Light/Dark Theme Toggle"
+msgstr "라이트/다크 테마 전환  "
+
+#: functions/theme-options.php:544
+msgid "Use dark instead of light base"
+msgstr "라이트 대신 다크 베이스 사용  "
+
+#: functions/theme-options.php:543
+msgid "Dark Theme"
+msgstr "다크 테마  "
+
+#: functions/theme-options.php:530
+msgid "Your logo image should have the double height of this to be high resolution"
+msgstr "로고 이미지는 고해상도를 위해 이 높이의 두 배여야 합니다  "
+
+#: functions/theme-options.php:529
+msgid "Header Logo Image Max-height"
+msgstr "헤더 로고 이미지 최대 높이  "
+
+#: functions/theme-options.php:516
+msgid "Max-width of the content on posts and pages"
+msgstr "게시물 및 페이지의 콘텐츠 최대 너비  "
+
+#: functions/theme-options.php:515
+msgid "Content Max-width"
+msgstr "콘텐츠 최대 너비  "
+
+#: functions/theme-options.php:502
+msgid "Max-width of the home & footer container"
+msgstr "홈 및 푸터 컨테이너의 최대 너비  "
+
+#: functions/theme-options.php:501
+msgid "Website Max-width"
+msgstr "웹사이트 최대 너비  "
+
+#: functions/theme-options.php:494
+msgid "Tahoma"
+msgstr "타호마  "
+
+#: functions/theme-options.php:493
+msgid "Verdana"
+msgstr "베르다나  "
+
+#: functions/theme-options.php:492
+msgid "Georgia"
+msgstr "조지아  "
+
+#: functions/theme-options.php:491
+msgid "Arial"
+msgstr "아리얼  "
+
+#: functions/theme-options.php:490
+msgid "PT Serif, Latin / Cyrillic-Ext"
+msgstr "PT 세리프, 라틴 / 키릴-확장  "
+
+#: functions/theme-options.php:489
+msgid "PT Serif, Latin-Ext"
+msgstr "PT 세리프, 라틴-확장  "
+
+#: functions/theme-options.php:488
+msgid "Open Sans, Latin / Cyrillic-Ext"
+msgstr "오픈 산스, 라틴 / 키릴-확장  "
+
+#: functions/theme-options.php:487
+msgid "Open Sans, Latin-Ext"
+msgstr "오픈 산스, 라틴-확장  "
+
+#: functions/theme-options.php:486
+msgid "Playfair Display, Latin / Cyrillic"
+msgstr "플레이페어 디스플레이, 라틴 / 키릴  "
+
+#: functions/theme-options.php:485
+msgid "Playfair Display, Latin-Ext"
+msgstr "플레이페어 디스플레이, 라틴-확장  "
+
+#: functions/theme-options.php:484
+msgid "Roboto Slab, Latin / Cyrillic-Ext"
+msgstr "로보토 슬랩, 라틴 / 키릴-확장  "
+
+#: functions/theme-options.php:483
+msgid "Roboto Slab, Latin-Ext"
+msgstr "로보토 슬랩, 라틴-확장  "
+
+#: functions/theme-options.php:482
+msgid "Roboto Condensed, Latin / Cyrillic-Ext"
+msgstr "로보토 콘덴스드, 라틴 / 키릴-확장  "
+
+#: functions/theme-options.php:481
+msgid "Roboto Condensed, Latin-Ext"
+msgstr "로보토 콘덴스드, 라틴-확장  "
+
+#: functions/theme-options.php:480
+msgid "Roboto, Latin / Cyrillic-Ext"
+msgstr "로보토, 라틴 / 키릴-확장  "
+
+#: functions/theme-options.php:479
+msgid "Roboto, Latin-Ext"
+msgstr "로보토, 라틴-확장"
+
+#: functions/theme-options.php:478
+msgid "Ubuntu, Latin / Cyrillic-Ext"
+msgstr "우분투, 라틴 / 키릴-확장  "
+
+#: functions/theme-options.php:477
+msgid "Ubuntu, Latin-Ext"
+msgstr "우분투, 라틴-확장  "
+
+#: functions/theme-options.php:476
+msgid "Inter, Latin"
+msgstr "인터, 라틴  "
+
+#: functions/theme-options.php:475
+msgid "Raleway, Latin"
+msgstr "랄러웨이, 라틴  "
+
+#: functions/theme-options.php:474
+msgid "Lato, Latin"
+msgstr "라토, 라틴  "
+
+#: functions/theme-options.php:473
+msgid "Source Sans Pro, Latin-Ext"
+msgstr "소스 산스 프로, 라틴-확장  "
+
+#: functions/theme-options.php:472
+msgid "Droid Serif, Latin"
+msgstr "드로이드 세리프, 라틴  "
+
+#: functions/theme-options.php:471
+msgid "Titillium Web, Latin-Ext"
+msgstr "티틸리움 웹, 라틴-확장  "
+
+#: functions/theme-options.php:467
+msgid "Select font for the theme"
+msgstr "테마에 사용할 폰트 선택  "
+
+#: functions/theme-options.php:466
+msgid "Font"
+msgstr "폰트  "
+
+#: functions/theme-options.php:458
+msgid "Turn on to use the styling options below"
+msgstr "아래의 스타일 옵션을 사용하려면 켜세요  "
+
+#: functions/theme-options.php:457
+msgid "Dynamic Styles"
+msgstr "동적 스타일  "
+
+#: functions/theme-options.php:448
+msgid "Open in new window"
+msgstr "새 창에서 열기  "
+
+#: functions/theme-options.php:443
+msgid "Set a unique color for your icon (optional)"
+msgstr "아이콘에 고유한 색상을 설정하세요 (선택 사항)  "
+
+#: functions/theme-options.php:442
+msgid "Icon Color"
+msgstr "아이콘 색상  "
+
+#: functions/theme-options.php:437
+msgid "Enter the full url for your icon button"
+msgstr "아이콘 버튼의 전체 URL을 입력하세요  "
+
+#: functions/theme-options.php:436
+msgid "Link"
+msgstr "링크  "
+
+#: functions/theme-options.php:431
+msgid "Font Awesome icons. Ex: fa-facebook "
+msgstr "폰트 어썸 아이콘. 예: fa-facebook  "
+
+#: functions/theme-options.php:430
+msgid "Icon Name"
+msgstr "아이콘 이름  "
+
+#: functions/theme-options.php:425
+msgid "Ex: Facebook"
+msgstr "예: 페이스북  "
+
+#: functions/theme-options.php:424
+msgid "Title"
+msgstr "제목  "
+
+#: functions/theme-options.php:417
+msgid "social link"
+msgstr "소셜 링크  "
+
+#: functions/theme-options.php:414 functions/theme-options.php:431
+msgid "View All"
+msgstr "전체 보기  "
+
+#: functions/theme-options.php:414
+msgid "Font Awesome names:"
+msgstr "폰트 어썸 이름:  "
+
+#: functions/theme-options.php:412
+msgid "Create and organize your social links"
+msgstr "소셜 링크를 만들고 정리하세요"
+
+#: functions/theme-options.php:411
+msgid "Create Social Links"
+msgstr "소셜 링크 만들기  "
+
+#: functions/theme-options.php:399
+msgid "(is_page) Primary - If a page has a unique sidebar, it will override this."
+msgstr "(페이지일 때) 기본 - 페이지에 고유한 사이드바가 있으면 이것이 우선합니다.  "
+
+#: functions/theme-options.php:398
+msgid "Default Page"
+msgstr "기본 페이지  "
+
+#: functions/theme-options.php:389
+msgid "(is_404) Primary"
+msgstr "(404일 때) 기본  "
+
+#: functions/theme-options.php:388 inc/page-title.php:32
+msgid "Error 404"
+msgstr "오류 404  "
+
+#: functions/theme-options.php:379
+msgid "(is_search) Primary"
+msgstr "(검색일 때) 기본  "
+
+#: functions/theme-options.php:378 inc/sidebar-search.php:3
+msgid "Search"
+msgstr "검색  "
+
+#: functions/theme-options.php:369
+msgid "(is_category) Primary"
+msgstr "(카테고리일 때) 기본  "
+
+#: functions/theme-options.php:368
+msgid "Archive - Category"
+msgstr "아카이브 - 카테고리  "
+
+#: functions/theme-options.php:359
+msgid "(is_archive) Primary"
+msgstr "(아카이브일 때) 기본  "
+
+#: functions/theme-options.php:358
+msgid "Archive"
+msgstr "아카이브  "
+
+#: functions/theme-options.php:349
+msgid "(is_single) Primary - If a single post has a unique sidebar, it will override this."
+msgstr "(단일 포스트일 때) 기본 - 단일 포스트에 고유한 사이드바가 있으면 이것이 우선합니다.  "
+
+#: functions/theme-options.php:348
+msgid "Single"
+msgstr "단일  "
+
+#: functions/theme-options.php:339
+msgid "(is_home) Primary"
+msgstr "(홈일 때) 기본  "
+
+#: functions/theme-options.php:338
+msgid "Home"
+msgstr "홈  "
+
+#: functions/theme-options.php:318
+msgid "Footer credit text"
+msgstr "푸터 크레딧 텍스트  "
+
+#: functions/theme-options.php:317
+msgid "Footer Credit"
+msgstr "푸터 크레딧  "
+
+#: functions/theme-options.php:309
+msgid "Replace the footer copyright text"
+msgstr "푸터 저작권 텍스트를 교체합니다  "
+
+#: functions/theme-options.php:308
+msgid "Footer Copyright"
+msgstr "푸터 저작권  "
+
+#: functions/theme-options.php:300
+msgid "Upload your custom logo image"
+msgstr "사용자 지정 로고 이미지를 업로드하세요  "
+
+#: functions/theme-options.php:299
+msgid "Footer Logo"
+msgstr "푸터 로고  "
+
+#: functions/theme-options.php:291
+msgid "Social link icon buttons"
+msgstr "소셜 링크 아이콘 버튼  "
+
+#: functions/theme-options.php:290
+msgid "Footer Social Links"
+msgstr "푸터 소셜 링크  "
+
+#: functions/theme-options.php:275
+msgid "Select columns to enable footer widgets. Recommended number: 3"
+msgstr "푸터 위젯을 활성화할 열을 선택하세요. 권장 개수: 3  "
+
+#: functions/theme-options.php:274
+msgid "Footer Widget Columns"
+msgstr "푸터 위젯 열"
+
+#: functions/theme-options.php:266
+msgid "A short description of you"
+msgstr "당신에 대한 간단한 설명  "
+
+#: functions/theme-options.php:265
+msgid "Profile Description"
+msgstr "프로필 설명  "
+
+#: functions/theme-options.php:257
+msgid "Your name appears below the image"
+msgstr "이름이 이미지 아래에 표시됩니다  "
+
+#: functions/theme-options.php:256
+msgid "Profile Name"
+msgstr "프로필 이름  "
+
+#: functions/theme-options.php:248
+msgid "Square size "
+msgstr "정사각형 크기  "
+
+#: functions/theme-options.php:247
+msgid "Profile Image"
+msgstr "프로필 이미지  "
+
+#: functions/theme-options.php:240
+msgid "Related by tags"
+msgstr "태그로 관련  "
+
+#: functions/theme-options.php:239
+msgid "Related by categories"
+msgstr "카테고리로 관련  "
+
+#: functions/theme-options.php:234
+msgid "Shows randomized related articles below the post"
+msgstr "게시물 아래에 무작위로 관련 글 표시  "
+
+#: functions/theme-options.php:233
+msgid "Single - Related Posts"
+msgstr "단일 - 관련 글  "
+
+#: functions/theme-options.php:226
+msgid "Below content"
+msgstr "콘텐츠 아래  "
+
+#: functions/theme-options.php:225
+msgid "Sidebar"
+msgstr "사이드바  "
+
+#: functions/theme-options.php:224 functions/theme-options.php:238
+msgid "Disable"
+msgstr "비활성화  "
+
+#: functions/theme-options.php:220
+msgid "Shows links to the next and previous article"
+msgstr "다음 및 이전 글로 이동하는 링크 표시  "
+
+#: functions/theme-options.php:219
+msgid "Single - Post Navigation"
+msgstr "단일 - 글 네비게이션  "
+
+#: functions/theme-options.php:211
+msgid "Shows post author description, if it exists"
+msgstr "작성자 설명이 있을 경우 표시  "
+
+#: functions/theme-options.php:210
+msgid "Single - Author Bio"
+msgstr "단일 - 작성자 소개  "
+
+#: functions/theme-options.php:202
+msgid "Arrow buttons for each entry"
+msgstr "각 항목에 대한 화살표 버튼  "
+
+#: functions/theme-options.php:201
+msgid "More Link"
+msgstr "더보기 링크  "
+
+#: functions/theme-options.php:193
+msgid "Comment count with bubbles"
+msgstr "말풍선과 함께 댓글 수  "
+
+#: functions/theme-options.php:192
+msgid "Comment Count"
+msgstr "댓글 수  "
+
+#: functions/theme-options.php:179
+msgid "Max number of words. Set it to 0 to disable."
+msgstr "최대 단어 수. 0으로 설정하면 비활성화됩니다.  "
+
+#: functions/theme-options.php:178
+msgid "Excerpt Length"
+msgstr "요약 길이  "
+
+#: functions/theme-options.php:170
+msgid "Home search field above blog posts"
+msgstr "블로그 게시물 위의 홈 검색 필드  "
+
+#: functions/theme-options.php:169
+msgid "Card: Search Field"
+msgstr "카드: 검색 필드"
+
+#: functions/theme-options.php:161
+msgid "Shown below featured carousel"
+msgstr "아래에 표시된 추천 캐러셀  "
+
+#: functions/theme-options.php:160
+msgid "Card: Recent Comments"
+msgstr "카드: 최근 댓글  "
+
+#: functions/theme-options.php:147
+msgid "Max number of highlight posts to display. Set it to 0 to disable."
+msgstr "하이라이트 게시글 최대 표시 개수. 0으로 설정하면 비활성화됩니다.  "
+
+#: functions/theme-options.php:146
+msgid "Highlight Post Count"
+msgstr "하이라이트 게시글 개수  "
+
+#: functions/theme-options.php:135
+msgid "Highlight Category"
+msgstr "하이라이트 카테고리  "
+
+#: functions/theme-options.php:122
+msgid "Max number of featured posts to display. Set it to 0 to disable"
+msgstr "추천 게시글 최대 표시 개수. 0으로 설정하면 비활성화됩니다.  "
+
+#: functions/theme-options.php:121
+msgid "Featured Post Count"
+msgstr "추천 게시글 개수  "
+
+#: functions/theme-options.php:115 functions/theme-options.php:140
+msgid "Select a category"
+msgstr "카테고리 선택  "
+
+#: functions/theme-options.php:111 functions/theme-options.php:136
+msgid "By not selecting a category, it will show your latest post(s) from all categories"
+msgstr "카테고리를 선택하지 않으면 모든 카테고리에서 최신 게시글이 표시됩니다.  "
+
+#: functions/theme-options.php:110
+msgid "Featured Category"
+msgstr "추천 카테고리  "
+
+#: functions/theme-options.php:102
+msgid "Exclude featured posts from the content below"
+msgstr "아래 내용에서 추천 게시글 제외  "
+
+#: functions/theme-options.php:101
+msgid "Featured Posts Exclude"
+msgstr "추천 게시글 제외  "
+
+#: functions/theme-options.php:93
+msgid "Shown above all sidebars except home & search"
+msgstr "홈과 검색을 제외한 모든 사이드바 위에 표시  "
+
+#: functions/theme-options.php:92
+msgid "Sidebar Search Field"
+msgstr "사이드바 검색 필드  "
+
+#: functions/theme-options.php:84
+msgid "Enable or disable the recommended plugins notice"
+msgstr "추천 플러그인 알림 활성화 또는 비활성화  "
+
+#: functions/theme-options.php:83
+msgid "Recommended Plugins"
+msgstr "추천 플러그인  "
+
+#: functions/theme-options.php:72
+msgid "Styling"
+msgstr "스타일링  "
+
+#: functions/theme-options.php:67
+msgid "Social Links"
+msgstr "소셜 링크  "
+
+#: functions/theme-options.php:62
+msgid "Sidebars"
+msgstr "사이드바  "
+
+#: functions/theme-options.php:57
+msgid "Footer"
+msgstr "푸터  "
+
+#: functions/theme-options.php:52 inc/profile.php:4
+msgid "Profile"
+msgstr "프로필  "
+
+#: functions/theme-options.php:47
+msgid "Blog"
+msgstr "블로그  "
+
+#: functions/theme-options.php:42
+msgid "General"
+msgstr "일반  "
+
+#: functions/theme-options.php:35
+msgid "Theme Options"
+msgstr "테마 옵션  "
+
+#: functions/theme-options.php:26
+msgid "Write a Review"
+msgstr "리뷰 작성"
+
+#: functions/theme-options.php:23
+msgid "Like This Theme?"
+msgstr "이 테마가 마음에 드시나요?"
+
+#: functions/theme-options.php:18
+msgid "View More Themes"
+msgstr "더 많은 테마 보기"
+
+#: functions/theme-options.php:16
+msgid "AlxMedia"
+msgstr "AlxMedia"
+
+#: functions/nav.php:301
+msgid "Current Page Parent"
+msgstr "현재 페이지 상위"
+
+#: functions/nav.php:287
+msgid "Current Page:"
+msgstr "현재 페이지:"
+
+#. Translators: %1$s: "Current Page:". %2$s: The menu-item title.
+#. Translators: %1$s: "Current Page Parent:". %2$s: The menu-item title.
+#: functions/nav.php:286 functions/nav.php:300
+msgid "<span class=\"screen-reader-text\">%1$s </span>%2$s"
+msgstr "<span class=\"screen-reader-text\">%1$s </span>%2$s"
+
+#: functions/nav.php:212
+msgid "Toggle Child Menu"
+msgstr "하위 메뉴 전환"
+
+#: functions/nav.php:170
+msgid "Expand Menu"
+msgstr "메뉴 확장"
+
+#: functions/meta-boxes.php:41
+msgid "Post Options"
+msgstr "게시글 옵션"
+
+#: functions/meta-boxes.php:31 functions/meta-boxes.php:51
+#: functions/theme-options.php:343 functions/theme-options.php:353
+#: functions/theme-options.php:363 functions/theme-options.php:373
+#: functions/theme-options.php:383 functions/theme-options.php:393
+#: functions/theme-options.php:403
+msgid "Select a sidebar"
+msgstr "사이드바 선택"
+
+#: functions/meta-boxes.php:29 functions/meta-boxes.php:49
+msgid "Primary Sidebar"
+msgstr "기본 사이드바"
+
+#: functions/meta-boxes.php:21
+msgid "Page Options"
+msgstr "페이지 옵션"
+
+#: functions/kirki/upgrade-notifications.php:30
+msgid "Important Upgrade Notice:"
+msgstr "중요한 업그레이드 안내:"
+
+#: functions/kirki/kirki-packages/settings/templates/settings-template.php:38
+msgid "Settings"
+msgstr "설정"
+
+#: functions/kirki/kirki-packages/settings/templates/settings-template.php:26
+msgid "The #1 Customizer Toolkit for WordPress Theme Developers."
+msgstr "워드프레스 테마 개발자를 위한 최고의 커스터마이저 툴킷입니다."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:34
+msgid "The following article provides a detailed explanation of the Clear Font Cache option in Kirki."
+msgstr "다음 글은 Kirki의 글꼴 캐시 삭제 옵션에 대해 자세히 설명합니다."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:31
+msgid "For more information, please refer to your theme's documentation."
+msgstr "자세한 내용은 테마의 문서를 참고해 주세요."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:27
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:37
+msgid "Documentation"
+msgstr "문서"
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:20
+msgid "It provides advanced customization options within the WordPress Customizer, allowing you to easily modify the appearance of your site."
+msgstr "워드프레스 커스터마이저 내에서 고급 사용자 지정 옵션을 제공하여 사이트의 외관을 쉽게 수정할 수 있습니다."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:17
+msgid "Kirki is a key component of the WordPress theme you have installed."
+msgstr "Kirki는 설치하신 워드프레스 테마의 핵심 구성 요소입니다."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/documentation.php:13
+msgid "Why do I see this?"
+msgstr "왜 이 메시지가 보이나요?"
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:26
+msgid "Clear Cache"
+msgstr "캐시 삭제"
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:19
+msgid "This is safe to do on production sites."
+msgstr "운영 중인 사이트에서도 안전하게 실행할 수 있습니다."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:16
+msgid "If Google Fonts selected in the Customizer are not displayed correctly, please try clearing the font cache."
+msgstr "커스터마이저에서 선택한 구글 폰트가 올바르게 표시되지 않을 경우, 글꼴 캐시를 삭제해 보세요."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:15
+msgid "In order to achieve GDPR-compliance, Kirki stores Google Fonts locally on your server."
+msgstr "GDPR 준수를 위해 Kirki는 구글 폰트를 서버에 로컬로 저장합니다."
+
+#: functions/kirki/kirki-packages/settings/templates/metaboxes/clear-font-cache.php:12
+msgid "Clear Font Cache"
+msgstr "폰트 캐시 지우기  "
+
+#: functions/kirki/kirki-packages/settings/src/SetupSettings.php:55
+msgid "Kirki"
+msgstr "키르키  "
+
+#: functions/kirki/kirki-packages/settings/src/SetupSettings.php:54
+#: functions/kirki/kirki-packages/settings/templates/settings-template.php:23
+msgid "Kirki Customizer Framework"
+msgstr "키르키 커스터마이저 프레임워크  "
+
+#: functions/kirki/kirki-packages/settings/src/Notice.php:144
+msgid "Discount notice has been dismissed"
+msgstr "할인 알림이 해제되었습니다  "
+
+#: functions/kirki/kirki-packages/settings/src/Notice.php:136
+msgid "You don't have capability to run this action"
+msgstr "이 작업을 실행할 권한이 없습니다  "
+
+#: functions/kirki/kirki-packages/settings/src/Notice.php:132
+msgid "Invalid nonce"
+msgstr "유효하지 않은 논스  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:184
+msgid "Ultra-Bold 900 Italic"
+msgstr "울트라-볼드 900 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:182
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:183
+msgid "Ultra-Bold 900"
+msgstr "울트라-볼드 900  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:181
+msgid "Extra-Bold 800 Italic"
+msgstr "엑스트라-볼드 800 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:179
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:180
+msgid "Extra-Bold 800"
+msgstr "엑스트라-볼드 800  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:178
+msgid "Bold 700 Italic"
+msgstr "볼드 700 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:177
+msgid "Bold 700"
+msgstr "볼드 700  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:176
+msgid "Semi-Bold 600 Italic"
+msgstr "세미-볼드 600 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:174
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:175
+msgid "Semi-Bold 600"
+msgstr "세미-볼드 600  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:173
+msgid "Medium 500 Italic"
+msgstr "미디엄 500 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:172
+msgid "Medium 500"
+msgstr "미디엄 500  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:171
+msgid "Normal 400 Italic"
+msgstr "노멀 400 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:169
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:170
+msgid "Normal 400"
+msgstr "노멀 400  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:168
+msgid "Book 300 Italic"
+msgstr "북 300 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:167
+msgid "Book 300"
+msgstr "북 300  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:166
+msgid "Light 200 Italic"
+msgstr "라이트 200 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:165
+msgid "Light 200"
+msgstr "라이트 200  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:164
+msgid "Ultra-Light 100 Italic"
+msgstr "울트라-라이트 100 이탤릭  "
+
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:162
+#: functions/kirki/kirki-packages/module-webfonts/src/Webfonts/Fonts.php:163
+msgid "Ultra-Light 100"
+msgstr "울트라-라이트 100  "
+
+#. translators: The title.
+#: functions/kirki/kirki-packages/module-sections/src/Section_Types/Nested.php:65
+msgid "Customizing &#9656; %s"
+msgstr "사용자 지정 중 &#9656; %s"
+
+#: functions/kirki/kirki-packages/module-sections/src/Section_Types/Nested.php:62
+msgid "Customizing"
+msgstr "사용자 지정  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:882
+msgid "Google Fonts"
+msgstr "구글 폰트  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:877
+msgid "Standard Fonts"
+msgstr "표준 폰트  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:850
+msgid "Defaults"
+msgstr "기본값  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:427
+msgid "Margin Bottom"
+msgstr "아래 여백  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:422
+msgid "Margin Top"
+msgstr "위 여백  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:387
+msgid "Wavy"
+msgstr "물결  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:386
+msgid "Solid"
+msgstr "실선  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:385
+msgid "Overline"
+msgstr "윗줄  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:384
+msgid "Line Through"
+msgstr "취소선  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:383
+msgid "Underline"
+msgstr "밑줄  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:379
+msgid "Text Decoration"
+msgstr "텍스트 장식  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:365
+msgid "Lowercase"
+msgstr "소문자  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:364
+msgid "Uppercase"
+msgstr "대문자  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:363
+msgid "Capitalize"
+msgstr "첫 글자 대문자  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:362
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:382
+msgid "None"
+msgstr "없음  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:359
+msgid "Text Transform"
+msgstr "텍스트 변환  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:354
+msgid "Justify"
+msgstr "양쪽 정렬  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:350
+msgid "Initial"
+msgstr "초기값  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:347
+msgid "Text Align"
+msgstr "텍스트 정렬  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:328
+msgid "Font Color"
+msgstr "폰트 색상  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:301
+msgid "Font Variant"
+msgstr "폰트 변형  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:274
+msgid "Font Family"
+msgstr "폰트 패밀리  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:199
+msgid "900 Italic"
+msgstr "900 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:195
+msgid "900"
+msgstr "900"
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:191
+msgid "800 Italic"
+msgstr "800 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:187
+msgid "800"
+msgstr "800  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:175
+msgid "600 Italic"
+msgstr "600 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:171
+msgid "600"
+msgstr "600  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:167
+msgid "500 Italic"
+msgstr "500 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:163
+msgid "500"
+msgstr "500  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:159
+msgid "300 Italic"
+msgstr "300 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:155
+msgid "300"
+msgstr "300  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:151
+msgid "200 Italic"
+msgstr "200 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:147
+msgid "200"
+msgstr "200  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:143
+msgid "100 Italic"
+msgstr "100 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:139
+msgid "100"
+msgstr "100  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:124
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:183
+msgid "700 Italic"
+msgstr "700 이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:120
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:179
+msgid "700"
+msgstr "700  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:116
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:135
+msgid "Italic"
+msgstr "이탤릭  "
+
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:112
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:131
+msgid "Regular"
+msgstr "레귤러  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:73
+msgid "Height"
+msgstr "높이  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:72
+msgid "Width"
+msgstr "너비  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:71
+msgid "Spacing"
+msgstr "간격  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:70
+msgid "Size"
+msgstr "크기  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:69
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:352
+msgid "Center"
+msgstr "가운데  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:68
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:353
+msgid "Right"
+msgstr "오른쪽  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:67
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:351
+msgid "Left"
+msgstr "왼쪽  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:66
+msgid "Bottom"
+msgstr "아래  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:65
+msgid "Top"
+msgstr "위"
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:64
+msgid "Word Spacing"
+msgstr "단어 간격  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:63
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:407
+msgid "Letter Spacing"
+msgstr "글자 간격  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:62
+msgid "Font Style"
+msgstr "글꼴 스타일  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:61
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:402
+msgid "Line Height"
+msgstr "줄 높이  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:60
+msgid "Font Weight"
+msgstr "글꼴 두께  "
+
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:59
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:323
+msgid "Font Size"
+msgstr "글꼴 크기  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:228
+msgid "Fixed"
+msgstr "고정  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:227
+msgid "Scroll"
+msgstr "스크롤  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:222
+msgid "Background Attachment"
+msgstr "배경 첨부  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:196
+msgid "Auto"
+msgstr "자동  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:195
+msgid "Contain"
+msgstr "맞춤  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:194
+msgid "Cover"
+msgstr "채우기  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:190
+msgid "Background Size"
+msgstr "배경 크기  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:164
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:55
+msgid "Right Bottom"
+msgstr "오른쪽 아래  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:163
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:54
+msgid "Right Center"
+msgstr "오른쪽 가운데  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:162
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:53
+msgid "Right Top"
+msgstr "오른쪽 위  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:161
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:58
+msgid "Center Bottom"
+msgstr "가운데 아래  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:160
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:57
+msgid "Center Center"
+msgstr "가운데 가운데  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:159
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:56
+msgid "Center Top"
+msgstr "가운데 위  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:158
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:52
+msgid "Left Bottom"
+msgstr "왼쪽 아래  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:157
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:51
+msgid "Left Center"
+msgstr "왼쪽 가운데  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:156
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:50
+msgid "Left Top"
+msgstr "왼쪽 위  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:152
+msgid "Background Position"
+msgstr "배경 위치  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:126
+msgid "Repeat Vertically"
+msgstr "수직 반복  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:125
+msgid "Repeat Horizontally"
+msgstr "수평 반복"
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:124
+msgid "Repeat All"
+msgstr "모두 반복  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:123
+msgid "No Repeat"
+msgstr "반복 없음  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:119
+msgid "Background Repeat"
+msgstr "배경 반복  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:103
+msgid "Background Image"
+msgstr "배경 이미지  "
+
+#: functions/kirki/kirki-packages/field-background/src/Background.php:84
+#: functions/theme-options.php:594
+msgid "Background Color"
+msgstr "배경 색상  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:486
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:488
+msgid "Change File"
+msgstr "파일 변경  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:486
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:490
+msgid "Add File"
+msgstr "파일 추가  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:475
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:480
+msgid "No File Selected"
+msgstr "선택된 파일 없음  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:454
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:456
+msgid "Change Image"
+msgstr "이미지 변경  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:454
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:458
+msgid "Add Image"
+msgstr "이미지 추가  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:443
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:448
+msgid "No Image Selected"
+msgstr "선택된 이미지 없음  "
+
+#. translators: %s represents the number of rows we're limiting the repeater to
+#. allow.
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:275
+msgid "Limit: %s rows"
+msgstr "제한: %s행  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:139
+msgid "Select a Page"
+msgstr "페이지 선택  "
+
+#. translators: %s represents the label of the row.
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:104
+msgid "Add new %s"
+msgstr "새 %s 추가  "
+
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:95
+msgid "row"
+msgstr "행  "
+
+#. translators: %s is the limit of selection number.
+#: functions/kirki/kirki-packages/control-react-select/src/Control/ReactSelect.php:169
+msgid "You can only select %s items"
+msgstr "최대 %s개 항목만 선택할 수 있습니다  "
+
+#: functions/kirki/kirki-packages/control-react-select/src/Control/ReactSelect.php:162
+msgid "Select..."
+msgstr "선택...  "
+
+#: functions/kirki/kirki-packages/control-image/src/Field/Image.php:117
+msgid "Choose image"
+msgstr "이미지 선택  "
+
+#: functions/kirki/kirki-packages/control-image/src/Field/Image.php:112
+msgid "Change image"
+msgstr "이미지 변경  "
+
+#: functions/kirki/kirki-packages/control-image/src/Control/Image.php:89
+#: functions/kirki/kirki-packages/control-image/src/Field/Image.php:111
+#: functions/kirki/kirki-packages/control-image/src/Field/Image.php:116
+msgid "Select image"
+msgstr "이미지 선택  "
+
+#: functions/kirki/kirki-packages/control-image/src/Control/Image.php:87
+#: functions/kirki/kirki-packages/control-image/src/Field/Image.php:113
+#: functions/kirki/kirki-packages/field-typography/src/Field/Typography.php:852
+msgid "Default"
+msgstr "기본값  "
+
+#: functions/kirki/kirki-packages/control-image/src/Control/Image.php:85
+#: functions/kirki/kirki-packages/control-image/src/Field/Image.php:114
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:453
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:485
+#: functions/kirki/kirki-packages/control-repeater/src/Control/Repeater.php:510
+msgid "Remove"
+msgstr "제거  "
+
+#: functions/kirki/kirki-packages/control-image/src/Control/Image.php:82
+#: functions/kirki/kirki-packages/control-image/src/Field/Image.php:115
+#: functions/kirki/kirki-packages/control-image/dist/control.js:1
+#: functions/kirki/kirki-packages/control-image/src/control.js:100
+#: functions/kirki/kirki-packages/control-image/dist/control.js:100
+msgid "No image selected"
+msgstr "선택된 이미지 없음  "
+
+#: functions/kirki/kirki-packages/control-dimension/src/Control/Dimension.php:67
+#: functions/kirki/kirki-packages/field-dimensions/src/Dimensions.php:74
+msgid "Invalid Value"
+msgstr "잘못된 값  "
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:116
+msgid "Miscelaneous"
+msgstr "기타"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:115
+msgid "Notifications"
+msgstr "알림"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:114
+msgid "Widgets"
+msgstr "위젯"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:113
+msgid "Taxonomies"
+msgstr "분류"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:112
+msgid "Products"
+msgstr "제품"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:110
+msgid "Social"
+msgstr "소셜"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:109
+msgid "Sorting"
+msgstr "정렬"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:108
+msgid "Posts"
+msgstr "게시물"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:106
+msgid "Image Editing"
+msgstr "이미지 편집"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:105
+msgid "Media"
+msgstr "미디어"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:104
+msgid "Post Formats"
+msgstr "게시물 형식"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:103
+msgid "Welcome Screen"
+msgstr "환영 화면"
+
+#: functions/kirki/kirki-packages/control-dashicons/src/Control/Dashicons.php:102
+msgid "Admin Menu"
+msgstr "관리자 메뉴"
+
+#: functions/kirki/kirki-packages/control-checkbox/src/Control/Checkbox_Switch.php:80
+msgid "Off"
+msgstr "끔"
+
+#: functions/kirki/kirki-packages/control-checkbox/src/Control/Checkbox_Switch.php:79
+msgid "On"
+msgstr "켬"
+
+#: functions/kirki/kirki-packages/compatibility/src/Kirki.php:191
+msgid "Kirki fields should not be added on customize_register. Please add them directly, or on init."
+msgstr "Kirki 필드는 customize_register에서 추가하지 마세요. 직접 추가하거나 init에서 추가해 주세요."
+
+#: functions/kirki/kirki-packages/compatibility/src/Init.php:261
+msgid "Don't show this again"
+msgstr "다시 보지 않기"
+
+#: functions/kirki/kirki-packages/compatibility/src/Init.php:260
+msgid "Install Plugin"
+msgstr "플러그인 설치"
+
+#: functions/kirki/kirki-packages/compatibility/src/Init.php:257
+msgid "Your theme uses a Font Awesome field for icons. To avoid issues with missing icons on your frontend we recommend you install the official Font Awesome plugin."
+msgstr "테마에서 아이콘을 위해 Font Awesome 필드를 사용하고 있습니다. 프론트엔드에서 아이콘이 누락되는 문제를 방지하려면 공식 Font Awesome 플러그인 설치를 권장합니다."
+
+#: functions/kirki/kirki-packages/compatibility/src/Init.php:206
+msgid "We detected you're using Kirki\\Compatibility\\Init::get_variables(). Please use \\Kirki\\Util\\Util::get_variables() instead."
+msgstr "Kirki\\Compatibility\\Init::get_variables()를 사용 중인 것으로 감지되었습니다. 대신 \\Kirki\\Util\\Util::get_variables()를 사용해 주세요."
+
+#. translators: The field ID where the error occurs.
+#: functions/kirki/kirki-packages/compatibility/src/Field.php:520
+#: functions/kirki/kirki-packages/compatibility/src/Field.php:531
+#: functions/kirki/kirki-packages/module-css/src/CSS.php:133
+#: functions/kirki/kirki-packages/module-css/src/CSS.php:144
+#: functions/kirki/kirki-packages/module-postmessage/src/Postmessage.php:69
+msgid "\"output\" invalid format in field %s. The \"output\" argument should be defined as an array of arrays."
+msgstr "필드 %s에서 \"output\" 형식이 잘못되었습니다. \"output\" 인수는 배열의 배열로 정의되어야 합니다."
+
+#. translators: %1$s represents the field ID where the error occurs.
+#: functions/kirki/kirki-packages/compatibility/src/Field.php:394
+msgid "\"partial_refresh\" invalid entry in field %s"
+msgstr "필드 %s에서 \"partial_refresh\" 항목이 잘못되었습니다."
+
+#. translators: %1$s represents the field ID where the error occurs. %2$s is
+#. the URL in the documentation site.
+#: functions/kirki/kirki-packages/compatibility/src/Field.php:278
+msgid "Config not defined for field %1$s - See %2$s for details on how to properly add fields."
+msgstr "필드 %1$s에 대한 설정이 정의되지 않았습니다 - 필드를 올바르게 추가하는 방법에 대한 자세한 내용은 %2$s를 참조하세요."
+
+#. translators: %s represents the field ID where the error occurs.
+#: functions/kirki/kirki-packages/compatibility/src/Field.php:267
+msgid "Typo found in field %s - setting instead of settings."
+msgstr "필드 %s에서 오타가 발견되었습니다 - settings 대신 setting이 사용되었습니다."
+
+#: functions/kirki/kirki-packages/compatibility/src/deprecated/functions.php:20
+msgid "%1$s or %2$s"
+msgstr "%1$s 또는 %2$s"
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: functions/class-tgm-plugin-activation.php:3520
+msgid "Installing Plugin %1$s (%2$d/%3$d)"
+msgstr "플러그인 %1$s 설치 중 (%2$d/%3$d)"
+
+#: functions/class-tgm-plugin-activation.php:3518
+msgid "All installations have been completed."
+msgstr "모든 설치가 완료되었습니다."
+
+#. translators: 1: plugin name.
+#: functions/class-tgm-plugin-activation.php:3517
+msgid "%1$s installed successfully."
+msgstr "%1$s가 성공적으로 설치되었습니다."
+
+#: functions/class-tgm-plugin-activation.php:3515
+msgid "The installation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "설치 프로세스가 시작됩니다. 일부 호스트에서는 이 과정이 다소 오래 걸릴 수 있으니, 잠시만 기다려 주세요."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: functions/class-tgm-plugin-activation.php:3512
+msgid "Installing and Activating Plugin %1$s (%2$d/%3$d)"
+msgstr "플러그인 %1$s 설치 및 활성화 중 (%2$d/%3$d)"
+
+#: functions/class-tgm-plugin-activation.php:3510
+msgid "All installations and activations have been completed."
+msgstr "모든 설치 및 활성화가 완료되었습니다."
+
+#. translators: 1: plugin name.
+#: functions/class-tgm-plugin-activation.php:3509
+#: functions/class-tgm-plugin-activation.php:3517
+msgid "Hide Details"
+msgstr "자세히 숨기기"
+
+#. translators: 1: plugin name.
+#: functions/class-tgm-plugin-activation.php:3509
+#: functions/class-tgm-plugin-activation.php:3517
+msgid "Show Details"
+msgstr "자세히 보기"
+
+#. translators: 1: plugin name.
+#: functions/class-tgm-plugin-activation.php:3509
+msgid "%1$s installed and activated successfully."
+msgstr "%1$s가 성공적으로 설치 및 활성화되었습니다."
+
+#: functions/class-tgm-plugin-activation.php:3507
+msgid "The installation and activation process is starting. This process may take a while on some hosts, so please be patient."
+msgstr "설치 및 활성화 프로세스가 시작됩니다. 일부 호스트에서는 이 과정이 다소 오래 걸릴 수 있으니, 잠시만 기다려 주세요."
+
+#. translators: 1: plugin name.
+#: functions/class-tgm-plugin-activation.php:3503
+msgid "The installation of %1$s failed."
+msgstr "%1$s 설치에 실패했습니다."
+
+#. translators: 1: plugin name, 2: error message.
+#: functions/class-tgm-plugin-activation.php:3501
+msgid "An error occurred while installing %1$s: <strong>%2$s</strong>."
+msgstr "%1$s 설치 중 오류가 발생했습니다: <strong>%2$s</strong>."
+
+#. translators: 1: plugin name, 2: action number 3: total number of actions.
+#: functions/class-tgm-plugin-activation.php:3498
+msgid "Updating Plugin %1$s (%2$d/%3$d)"
+msgstr "플러그인 %1$s 업데이트 중 (%2$d/%3$d)"
+
+#: functions/class-tgm-plugin-activation.php:3158
+msgid "Plugin activation failed."
+msgstr "플러그인 활성화에 실패했습니다."
+
+#: functions/class-tgm-plugin-activation.php:2934
+msgid "No plugins are available to be activated at this time."
+msgstr "현재 활성화할 수 있는 플러그인이 없습니다."
+
+#: functions/class-tgm-plugin-activation.php:2908
+msgid "No plugins were selected to be activated. No action taken."
+msgstr "활성화할 플러그인이 선택되지 않았습니다. 아무 작업도 수행되지 않았습니다."
+
+#: functions/class-tgm-plugin-activation.php:2802
+msgid "No plugins are available to be updated at this time."
+msgstr "현재 업데이트할 수 있는 플러그인이 없습니다."
+
+#: functions/class-tgm-plugin-activation.php:2800
+msgid "No plugins are available to be installed at this time."
+msgstr "현재 설치할 수 있는 플러그인이 없습니다."
+
+#: functions/class-tgm-plugin-activation.php:2759
+msgid "No plugins were selected to be updated. No action taken."
+msgstr "업데이트할 플러그인이 선택되지 않았습니다. 아무 작업도 수행되지 않았습니다."
+
+#: functions/class-tgm-plugin-activation.php:2757
+msgid "No plugins were selected to be installed. No action taken."
+msgstr "설치할 플러그인이 선택되지 않았습니다. 아무 작업도 수행되지 않았습니다."
+
+#: functions/class-tgm-plugin-activation.php:2726
+msgid "Activate"
+msgstr "활성화"
+
+#: functions/class-tgm-plugin-activation.php:2723
+msgid "Update"
+msgstr "업데이트"
+
+#: functions/class-tgm-plugin-activation.php:2717
+msgid "Install"
+msgstr "설치"
+
+#: functions/class-tgm-plugin-activation.php:2684
+msgid "Upgrade message from the plugin author:"
+msgstr "플러그인 작성자의 업그레이드 메시지:"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: functions/class-tgm-plugin-activation.php:2614
+msgid "Activate %2$s"
+msgstr "%2$s 활성화"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: functions/class-tgm-plugin-activation.php:2608
+msgid "Update %2$s"
+msgstr "%2$s 업데이트"
+
+#. translators: %2$s: plugin name in screen reader markup
+#: functions/class-tgm-plugin-activation.php:2603
+msgid "Install %2$s"
+msgstr "%2$s 설치"
+
+#: functions/class-tgm-plugin-activation.php:2554
+msgid "Status"
+msgstr "상태"
+
+#: functions/class-tgm-plugin-activation.php:2553
+msgid "Version"
+msgstr "버전"
+
+#: functions/class-tgm-plugin-activation.php:2549
+msgid "Type"
+msgstr "유형"
+
+#: functions/class-tgm-plugin-activation.php:2548
+msgid "Source"
+msgstr "소스"
+
+#: functions/class-tgm-plugin-activation.php:2547
+msgid "Plugin"
+msgstr "플러그인"
+
+#: functions/class-tgm-plugin-activation.php:2533
+msgid "No plugins to install, update or activate."
+msgstr "설치, 업데이트 또는 활성화할 플러그인이 없습니다."
+
+#: functions/class-tgm-plugin-activation.php:2510
+msgid "Available version:"
+msgstr "사용 가능한 버전:"
+
+#: functions/class-tgm-plugin-activation.php:2498
+msgid "Minimum required version:"
+msgstr "최소 필요 버전:"
+
+#: functions/class-tgm-plugin-activation.php:2490
+msgid "Installed version:"
+msgstr "설치된 버전:"
+
+#: functions/class-tgm-plugin-activation.php:2482
+msgctxt "as in: \"version nr unknown\""
+msgid "unknown"
+msgstr "알 수 없음"
+
+#. translators: 1: number of plugins.
+#: functions/class-tgm-plugin-activation.php:2400
+msgid "To Activate <span class=\"count\">(%s)</span>"
+msgid_plural "To Activate <span class=\"count\">(%s)</span>"
+msgstr[0] "활성화 <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: functions/class-tgm-plugin-activation.php:2396
+msgid "Update Available <span class=\"count\">(%s)</span>"
+msgid_plural "Update Available <span class=\"count\">(%s)</span>"
+msgstr[0] "사용할 수 있는 업데이트 <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: functions/class-tgm-plugin-activation.php:2392
+msgid "To Install <span class=\"count\">(%s)</span>"
+msgid_plural "To Install <span class=\"count\">(%s)</span>"
+msgstr[0] "설치 <span class=\"count\">(%s)</span>"
+
+#. translators: 1: number of plugins.
+#: functions/class-tgm-plugin-activation.php:2388
+msgctxt "plugins"
+msgid "All <span class=\"count\">(%s)</span>"
+msgid_plural "All <span class=\"count\">(%s)</span>"
+msgstr[0] "모두 <span class=\"count\">(%s)</span>"
+
+#. translators: 1: install status, 2: update status
+#: functions/class-tgm-plugin-activation.php:2342
+msgctxt "Install/Update Status"
+msgid "%1$s, %2$s"
+msgstr "%1$s, %2$s"
+
+#: functions/class-tgm-plugin-activation.php:2333
+msgid "Update recommended"
+msgstr "업데이트 권장"
+
+#: functions/class-tgm-plugin-activation.php:2330
+msgid "Requires Update"
+msgstr "업데이트 필요"
+
+#: functions/class-tgm-plugin-activation.php:2327
+msgid "Required Update not Available"
+msgstr "필수 업데이트를 사용할 수 없음"
+
+#: functions/class-tgm-plugin-activation.php:2321
+msgid "Active"
+msgstr "활성화됨"
+
+#: functions/class-tgm-plugin-activation.php:2319
+msgid "Installed But Not Activated"
+msgstr "설치되었으나 활성화되지 않음"
+
+#: functions/class-tgm-plugin-activation.php:2315
+msgid "Not Installed"
+msgstr "설치되지 않음"
+
+#: functions/class-tgm-plugin-activation.php:2298
+msgid "Pre-Packaged"
+msgstr "사전 패키지"
+
+#: functions/class-tgm-plugin-activation.php:2295
+msgid "External Source"
+msgstr "외부 소스"
+
+#: functions/class-tgm-plugin-activation.php:2292
+msgid "WordPress Repository"
+msgstr "워드프레스 저장소"
+
+#: functions/class-tgm-plugin-activation.php:2276
+msgid "Recommended"
+msgstr "권장"
+
+#: functions/class-tgm-plugin-activation.php:2273
+msgid "Required"
+msgstr "필수"
+
+#. translators: %s: version number
+#: functions/class-tgm-plugin-activation.php:1982
+msgid "TGMPA v%s"
+msgstr "TGMPA v%s"
+
+#: functions/class-tgm-plugin-activation.php:1121
+#: functions/class-tgm-plugin-activation.php:2948
+msgctxt "plugin A *and* plugin B"
+msgid "and"
+msgstr "그리고"
+
+#: functions/class-tgm-plugin-activation.php:937
+msgid "The remote plugin package consists of more than one file, but the files are not packaged in a folder."
+msgstr "원격 플러그인 패키지는 하나 이상의 파일로 구성되어 있지만, 파일들이 폴더에 패키징되어 있지 않습니다."
+
+#: functions/class-tgm-plugin-activation.php:934
+#: functions/class-tgm-plugin-activation.php:937
+msgid "Please contact the plugin provider and ask them to package their plugin according to the WordPress guidelines."
+msgstr "플러그인 제공자에게 연락하여 워드프레스 가이드라인에 따라 플러그인을 패키징해 달라고 요청하십시오."
+
+#: functions/class-tgm-plugin-activation.php:934
+msgid "The remote plugin package does not contain a folder with the desired slug and renaming did not work."
+msgstr "원격 플러그인 패키지에 원하는 슬러그의 폴더가 포함되어 있지 않으며, 이름 변경도 작동하지 않았습니다."
+
+#: functions/class-tgm-plugin-activation.php:523
+msgid "Update Required"
+msgstr "업데이트 필요"
+
+#: functions/class-tgm-plugin-activation.php:522
+msgid "This plugin needs to be updated to be compatible with your theme."
+msgstr "이 플러그인은 테마와 호환되도록 업데이트가 필요합니다."
+
+#: functions/class-tgm-plugin-activation.php:397
+msgid "Please contact the administrator of this site for help."
+msgstr "도움을 받으려면 이 사이트의 관리자에게 문의하십시오."
+
+#: functions/class-tgm-plugin-activation.php:396
+msgid "There are one or more required or recommended plugins to install, update or activate."
+msgstr "설치, 업데이트 또는 활성화해야 하는 필수 또는 권장 플러그인이 하나 이상 있습니다."
+
+#: functions/class-tgm-plugin-activation.php:395
+msgid "Dismiss this notice"
+msgstr "이 알림 닫기"
+
+#. translators: 1: dashboard link.
+#: functions/class-tgm-plugin-activation.php:394
+msgid "All plugins installed and activated successfully. %1$s"
+msgstr "모든 플러그인이 성공적으로 설치 및 활성화되었습니다. %1$s"
+
+#. translators: 1: plugin name.
+#: functions/class-tgm-plugin-activation.php:392
+msgid "Plugin not activated. A higher version of %s is needed for this theme. Please update the plugin."
+msgstr "플러그인이 활성화되지 않았습니다. 이 테마에는 %s의 더 높은 버전이 필요합니다. 플러그인을 업데이트해 주십시오."
+
+#. translators: 1: plugin name.
+#: functions/class-tgm-plugin-activation.php:390
+msgid "No action taken. Plugin %1$s was already active."
+msgstr "아무런 조치도 취하지 않았습니다. 플러그인 %1$s는 이미 활성화되어 있습니다."
+
+#: functions/class-tgm-plugin-activation.php:388
+#: functions/class-tgm-plugin-activation.php:2952
+msgid "The following plugin was activated successfully:"
+msgid_plural "The following plugins were activated successfully:"
+msgstr[0] "다음 플러그인 활성화 성공:"
+
+#: functions/class-tgm-plugin-activation.php:387
+#: functions/class-tgm-plugin-activation.php:3159
+msgid "Plugin activated successfully."
+msgstr "플러그인이 성공적으로 활성화되었습니다."
+
+#: functions/class-tgm-plugin-activation.php:386
+#: functions/class-tgm-plugin-activation.php:827
+#: functions/class-tgm-plugin-activation.php:2533
+#: functions/class-tgm-plugin-activation.php:3580
+msgid "Return to the Dashboard"
+msgstr "대시보드로 돌아가기"
+
+#: functions/class-tgm-plugin-activation.php:385
+msgid "Return to Required Plugins Installer"
+msgstr "필수 플러그인 설치 프로그램으로 돌아가기"
+
+#: functions/class-tgm-plugin-activation.php:380
+msgid "Begin activating plugin"
+msgid_plural "Begin activating plugins"
+msgstr[0] "플러그인 활성화 시작"
+
+#: functions/class-tgm-plugin-activation.php:375
+msgid "Begin updating plugin"
+msgid_plural "Begin updating plugins"
+msgstr[0] "플러그인 업데이트 시작"
+
+#: functions/class-tgm-plugin-activation.php:370
+msgid "Begin installing plugin"
+msgid_plural "Begin installing plugins"
+msgstr[0] "플러그인 업데이트 시작"
+
+#. translators: 1: plugin name(s).
+#: functions/class-tgm-plugin-activation.php:364
+msgid "The following recommended plugin is currently inactive: %1$s."
+msgid_plural "The following recommended plugins are currently inactive: %1$s."
+msgstr[0] "다음 권장 플러그인이 현재 비활성 상태입니다: %1$s."
+
+#. translators: 1: plugin name(s).
+#: functions/class-tgm-plugin-activation.php:358
+msgid "The following required plugin is currently inactive: %1$s."
+msgid_plural "The following required plugins are currently inactive: %1$s."
+msgstr[0] "다음 필수 플러그인이 현재 비활성 상태입니다: %1$s."
+
+#. translators: 1: plugin name(s).
+#: functions/class-tgm-plugin-activation.php:352
+msgid "There is an update available for: %1$s."
+msgid_plural "There are updates available for the following plugins: %1$s."
+msgstr[0] "다음 플러그인의 업데이트가 가능합니다: %1$s."
+
+#. translators: 1: plugin name(s).
+#: functions/class-tgm-plugin-activation.php:346
+msgid "The following plugin needs to be updated to its latest version to ensure maximum compatibility with this theme: %1$s."
+msgid_plural "The following plugins need to be updated to their latest version to ensure maximum compatibility with this theme: %1$s."
+msgstr[0] "이 테마와의 호환성을 최대한 보장하려면 다음 플러그인을 최신 버전으로 업데이트해야 합니다: %1$s."
+
+#. translators: 1: plugin name(s).
+#: functions/class-tgm-plugin-activation.php:340
+msgid "This theme recommends the following plugin: %1$s."
+msgid_plural "This theme recommends the following plugins: %1$s."
+msgstr[0] "이 테마에는 다음 플러그인을 권장합니다: %1$s."
+
+#. translators: 1: plugin name(s).
+#: functions/class-tgm-plugin-activation.php:334
+msgid "This theme requires the following plugin: %1$s."
+msgid_plural "This theme requires the following plugins: %1$s."
+msgstr[0] "이 테마에는 다음 플러그인이 필요합니다: %1$s."
+
+#: functions/class-tgm-plugin-activation.php:333
+msgid "Something went wrong with the plugin API."
+msgstr "플러그인 API에 문제가 발생했습니다."
+
+#. translators: %s: plugin name.
+#: functions/class-tgm-plugin-activation.php:332
+msgid "Updating Plugin: %s"
+msgstr "플러그인 업데이트 중: %s"
+
+#. translators: %s: plugin name.
+#: functions/class-tgm-plugin-activation.php:330
+msgid "Installing Plugin: %s"
+msgstr "플러그인 설치 중: %s"
+
+#: functions/class-tgm-plugin-activation.php:328
+msgid "Install Plugins"
+msgstr "플러그인 설치"
+
+#: functions/class-tgm-plugin-activation.php:327
+msgid "Install Required Plugins"
+msgstr "필수 플러그인 설치"
+
+#: functions.php:600
+msgid "WP-PageNavi"
+msgstr "WP-PageNavi"
+
+#: functions.php:596
+msgid "Regenerate Thumbnails"
+msgstr "썸네일 재생성"
+
+#: functions.php:592
+msgid "Meta Box"
+msgstr "메타 박스"
+
+#: functions.php:588
+msgid "Alx Extensions"
+msgstr "Alx 확장 기능"
+
+#: functions.php:187
+msgid "Footer 4"
+msgstr "푸터 4"
+
+#: functions.php:186
+msgid "Footer 3"
+msgstr "푸터 3"
+
+#: functions.php:185
+msgid "Footer 2"
+msgstr "푸터 2  "
+
+#: functions.php:184 functions.php:185 functions.php:186 functions.php:187
+msgid "Widgetized footer"
+msgstr "위젯화된 푸터  "
+
+#: functions.php:184
+msgid "Footer 1"
+msgstr "푸터 1  "
+
+#: functions.php:182
+msgid "Normal full width sidebar"
+msgstr "일반 전체 폭 사이드바  "
+
+#: functions.php:182
+msgid "Primary"
+msgstr "기본  "
+
+#: functions.php:88
+msgid "Header"
+msgstr "헤더  "
+
+#: functions.php:87
+msgid "Mobile"
+msgstr "모바일  "
+
+#: footer.php:68
+msgid "Theme by"
+msgstr "테마 제작  "
+
+#: footer.php:68
+msgid "https://wordpress.org"
+msgstr "https://wordpress.org  "
+
+#: footer.php:68
+msgid "Powered by"
+msgstr "구동  "
+
+#: footer.php:62
+msgid "All Rights Reserved."
+msgstr "모든 권리 보유.  "
+
+#: footer.php:62
+msgid "Y"
+msgstr "Y  "
+
+#: content-featured.php:21 inc/header-single.php:22
+msgid "by"
+msgstr "작성자  "
+
+#: content-featured.php:15 inc/header-single.php:16
+msgid "in"
+msgstr "카테고리  "
+
+#: comments.php:106
+msgid "Comments are closed."
+msgstr "댓글이 닫혔습니다.  "
+
+#: comments.php:76
+msgid "Comments"
+msgstr "댓글  "
+
+#: comments.php:59
+msgid "Older Comments"
+msgstr "이전 댓글  "
+
+#: comments.php:58
+msgid "Newer Comments"
+msgstr "다음 댓글  "
+
+#. translators: 1: Number of comments, 2: Post title.
+#: comments.php:27
+msgctxt "comments title"
+msgid "%1$s reply on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s replies on &ldquo;%2$s&rdquo;"
+msgstr[0] "&ldquo;%2$s&rdquo;에 대한 %1$s개의 댓글"
+
+#. translators: %s: Post title.
+#: comments.php:23
+msgctxt "comments title"
+msgid "One reply on &ldquo;%s&rdquo;"
+msgstr "&ldquo;%s&rdquo;에 대한 한 개의 댓글"
+
+#: comments.php:20
+msgid "Leave a comment"
+msgstr "댓글 남기기  "
+
+#. Author URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://agnarson.com"
+msgstr "https://agnarson.com  "
+
+#. Author of the theme
+#: style.css
+#, gp-priority: low
+msgid "Alexander Agnarson"
+msgstr "알렉산더 아그나르손  "
+
+#. Theme URI of the theme
+#: style.css
+#, gp-priority: low
+msgid "https://agnarson.com/wpthemes/dashwall/"
+msgstr "https://agnarson.com/wpthemes/dashwall/"

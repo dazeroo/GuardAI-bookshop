@@ -1,0 +1,31 @@
+.bs-card{ background:#fff; border-radius:16px; box-shadow:0 6px 20px rgba(0,0,0,.08); overflow:hidden; }
+.bs-card-img{ width:100%; height:260px; object-fit:cover; display:block; }
+.bs-card-img--placeholder{
+  height:260px;
+  background: linear-gradient(180deg, #f6f7f9, #eceff3);
+}
+.bs-card-body{ padding:16px 18px; }
+.bs-card-title{ font-size:18px; margin:0 0 6px; }
+.bs-card-sub{ color:#6b7280; font-size:14px; }
+
+
+/* 이지 폭 살짝 제한 (선택) */
+.site-content .container, .content-area, .site-main {
+  max-width: 1200px; margin: 0 auto;
+}
+
+/* 3열 고정 그리드 */
+.bs-grid{
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, minmax(0,1fr));
+}
+
+/* 반응형: 태블릿 2열, 모바일 1열 */
+@media (max-width: 1024px){
+  .bs-grid{ grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 640px){
+  .bs-grid{ grid-template-columns: 1fr; }
+}
+
